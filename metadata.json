@@ -1,0 +1,6 @@
+{
+  "name": "Akand Furniture Catalogue",
+  "description": "A production-ready fit-to-screen 3D page-flip digital catalogue viewer for Akand Furniture featuring 120 pages of luxury collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

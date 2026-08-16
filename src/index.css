@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden !important;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FAF8F5;
+    color: #2C2621;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 3D Flipbook Core Styles */
+.perspective-3d {
+  perspective: 2500px;
+  perspective-origin: center center;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-origin-left {
+  transform-origin: left center;
+}
+
+.flip-origin-right {
+  transform-origin: right center;
+}
+
+/* Custom Scrollbar for Drawer only */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(61, 53, 46, 0.04);
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(61, 53, 46, 0.2);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(61, 53, 46, 0.4);
+}
+
+/* Paper realistic textures & shadows */
+.book-shadow {
+  box-shadow: 
+    0 25px 50px -12px rgba(44, 38, 33, 0.25),
+    0 10px 20px -5px rgba(44, 38, 33, 0.15),
+    0 0 0 1px rgba(61, 53, 46, 0.08);
+}
+
+.page-spine-shadow-left {
+  background: linear-gradient(to left, rgba(30, 25, 20, 0.18) 0%, rgba(30, 25, 20, 0.06) 6%, transparent 18%);
+}
+
+.page-spine-shadow-right {
+  background: linear-gradient(to right, rgba(30, 25, 20, 0.18) 0%, rgba(30, 25, 20, 0.06) 6%, transparent 18%);
+}
+
+.page-curl-highlight {
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0) 0%, 
+    rgba(255, 255, 255, 0.25) 45%, 
+    rgba(255, 255, 255, 0.4) 50%, 
+    rgba(0, 0, 0, 0.15) 60%, 
+    rgba(0, 0, 0, 0) 100%);
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="h-full w-full overflow-hidden bg-[#FAF8F5]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Akand Furniture — Master Digital Catalogue 2026/2027</title>
+    <meta name="description" content="Akand Furniture 3D interactive digital catalogue viewer featuring 120 pages of luxury architectural living, dining, bedroom, and executive collections." />
+    <meta property="og:title" content="Akand Furniture — Master Digital Catalogue" />
+    <meta property="og:description" content="Explore 120 pages of bespoke architectural furniture and sustainable woodcraft in our interactive 3D digital catalogue." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#FAF8F5" />
+    <link rel="icon" type="image/png" href="/image/LOGO.png" />
+    <script>
+      (function() {
+        try {
+          var originalFetch = typeof window !== 'undefined' && window.fetch ? window.fetch.bind(window) : undefined;
+          if (typeof window !== 'undefined') {
+            Object.defineProperty(window, 'fetch', {
+              configurable: true,
+              enumerable: true,
+              get: function() {
+                return originalFetch;
+              },
+              set: function(val) {
+                originalFetch = val;
+              }
+            });
+          }
+        } catch (e) {
+          // Ignore if cannot redefine
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body class="h-full w-full overflow-hidden select-none bg-[#FAF8F5] text-[#2C2621] antialiased">
+    <div id="root" class="h-full w-full overflow-hidden"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
